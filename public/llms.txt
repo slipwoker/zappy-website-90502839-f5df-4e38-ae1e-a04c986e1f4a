@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+Golden Gate Tours מציעה טיולים מאורגנים לוייטנאם, פיליפינים, גאורגיה ואזרבייג&#39;אן. חוויות קבוצתיות בלתי נשכחות ליעדים אקזוטיים. הצטרפו עכשיו!
+
+### יעדים
+https://example.com/destinations
+מוכנים להרפתקה? גלו את יעדי החלום שלנו: וייטנאם, פיליפינים, גאורגיה ואזרבייג&#39;אן. טיולים מאורגנים לכל טעם עם ליווי מקצועי לאורך כל הדרך.
+
+### אודות
+https://example.com/about
+Golden Gate Tours נוסדה מתוך אהבה אמיתית לטיולים ולגילוי תרבויות. למדו מי אנחנו, מה מניע אותנו ולמה אלפי נוסעים בוחרים בנו לטיול המאורגן הבא שלהם.
+
+### צור קשר
+https://example.com/contact
+יש לכם שאלות על טיול מאורגן לוייטנאם, פיליפינים או הקווקז? צוות Golden Gate Tours כאן בשבילכם. צרו קשר עוד היום ונבנה יחד את מסלול החלומות שלכם.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
